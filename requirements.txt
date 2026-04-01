@@ -225,7 +225,7 @@ werkzeug==3.1.5
     # via
     #   dash
     #   flask
-wheel==0.45.1
+wheel==0.46.2
     # via selectzyme-app (pyproject.toml::build-system.requires)
 wordcloud==1.9.4
     # via ydata-profiling
